@@ -1,0 +1,32 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and local certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+
+# Build output
+**/target/
+**/build/
+*.class
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# OS metadata and logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
